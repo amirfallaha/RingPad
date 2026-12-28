@@ -1,0 +1,55 @@
+name: Report a problem
+description: Something does not work as the guide says
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please write in English or Arabic. **Never attach a file from the folders `backups` or `build`:** they hold the pairing data of your devices and the program of 8BitDo.
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part?
+      options:
+        - Installing on the controller
+        - Installing on the dongle
+        - Lights, percentage or settings
+        - Mouse mode
+        - PC keys or macros
+        - The add-on for the 8BitDo app
+        - The tray program
+        - The guide
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: How is the controller connected?
+      options:
+        - USB cable
+        - 2.4G dongle
+        - Bluetooth
+        - Not connected
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+      description: Which buttons do you press, in which order? Does it happen every time?
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: RingPad on the controller, the 8BitDo app, Windows
+      placeholder: RingPad 12, 8BitDo Ultimate Software V2 1.16, Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What did the tool print?
+      description: Only for installing. Remove your user name if it is in a path.
+      render: text
