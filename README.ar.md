@@ -4,7 +4,7 @@
 
 نسبة الشحن على حلقات الضوء، وأزرار الكمبيوتر، والماكروز، ووضع الماوس ليد **8BitDo Ultimate 2 Wireless**.
 
-[English](README.md) · **العربية**
+**العربية** · [English](README.md)
 
 ![نسبة الشحن على الحلقتين عند 18 و45 و73 و100 بالمئة](docs/images/rings.svg)
 
@@ -49,7 +49,7 @@
 
 ## الرخصة
 
-[MIT](LICENSE). ثلاث أدوات مأخوذة من مشروع آخر، والتفاصيل في [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md).
+الرخصة هي [MIT](LICENSE). ثلاث أدوات مأخوذة من مشروع آخر، والتفاصيل في [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md).
 كُتب الكود بمساعدة Claude.
 
 </div>

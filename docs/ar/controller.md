@@ -2,7 +2,7 @@
 
 # 1. اليد
 
-[English](../controller.md) · **العربية** · [الصفحة الأولى](../../README.ar.md)
+**العربية** · [English](../controller.md) · [الصفحة الأولى](../../README.ar.md)
 
 يأخذ هذا نحو عشر دقائق. أولاً تصنع نسخة احتياطية، ثم نسختك من برنامج RingPad، ثم تركّبه.
 
@@ -75,7 +75,7 @@ python tools/flash.py --image build/ringpad-controller-v12.bin --base backups/co
 
 <div dir="rtl">
 
-اكتب `--image` و`--base` دائماً كما في الأعلى. بدونهما يبحث `flash.py` عن تعديل آخر ليس من RingPad.
+اكتب <code dir="ltr">--image</code> و<code dir="ltr">--base</code> دائماً كما في الأعلى. بدونهما يبحث `flash.py` عن تعديل آخر ليس من RingPad.
 
 الآن اضغط **المربع + النجمة** مع الاستمرار، فتظهر نسبة الشحن على الحلقتين. الباقي في صفحة [طريقة الاستعمال](usage.md).
 
