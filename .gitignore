@@ -1,0 +1,17 @@
+# Private: the backups hold the pairing data of your own devices
+backups/
+
+# Holds the program of 8BitDo: never publish
+build/
+*.bin
+*.dat
+apps/addon/app-files/
+
+# Made by the build scripts and the tests; bin also holds your own keys and macros
+bin/
+test-results/
+*.dll
+*.exe
+*.rsp
+__pycache__/
+*.pyc
